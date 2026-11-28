@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "name": "untitled-banner",
-  "kind": "banner",
+  "name": "untitled-home",
+  "kind": "home",
   "mode": "parent-only",
   "childManaged": false,
   "keyType": "bundle-name",
-  "urlTemplate": "https://untitled-world.github.io/untitled-banner/{path}",
-  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-banner/",
+  "urlTemplate": "https://untitled-world.github.io/untitled-home/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-home/",
   "status": "ready"
 }
