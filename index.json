@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "name": "untitled-banner",
-  "kind": "banner",
+  "name": "untitled-home",
+  "kind": "home",
   "assetVersion": "7.1.0.95",
   "updatedAt": "2026-11-28T06:03:28.162681+00:00",
   "bundleCount": 1334,
